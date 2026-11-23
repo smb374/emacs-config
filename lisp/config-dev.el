@@ -107,4 +107,8 @@
   :ensure nil
   :mode ("\\.md\\'" . markdown-ts-mode))
 
+(use-package markdown-indent-mode
+  :ensure t
+  :hook (markdown-ts-mode . markdown-indent-mode))
+
 (provide 'config-dev)
