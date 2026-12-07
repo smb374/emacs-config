@@ -59,6 +59,7 @@
            ("a" . org-agenda)
            ("c" . org-capture)
            ("s" . org-store-link)
+           ("w" . my/org-week-digest)
            ("k" . org-insert-link-global)
            ("f" . org-roam-node-find)
            ("i" . org-roam-node-insert)
